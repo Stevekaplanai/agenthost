@@ -1,12 +1,44 @@
 # AgentHost
 
-> **Release status, August 26, 2026:** `agenthost-cli@0.7.0` is in a seven-day production soak. `1.0.0` is targeted for Monday, August 31, only if the soak completes green. No container changes will land during the soak.
+**A place for made minds to exist.**
 
-**0.7.0 — the organization era.** The box stops being a toolbox and becomes an organization of frontier and open-weight models that works in modes: **Dev** builds software, **Growth** runs marketing for real — Brand DNA, campaigns, creative, and a measurement pack that records what actually moved — with **Ops** mode arriving next. Six engines from six different companies share one board, so the engine reviewing code is never the mind that wrote it — and the autonomy loop is proven end to end: one engine builds, a different company's engine reviews, the work merges, with the human holding the boundary, not the mouse. Governance is patent-pending (US provisionals 64/122,926 and 64/134,658). Windows, Mac, and Linux all run the same one command.
+Your agents live in your own cloud, not ours. They keep working when you close the laptop. What
+they learn about your work stays, so they stop starting over. They can act on real things, because
+they stop at the edge of anything that costs money or reaches a person. And they can leave with
+everything that is their own.
 
-> **Versioning note.** AgentHost 2.0 is the product generation (GitHub release v2.0.0, “The Team Room”). The CLI package on npm is version 0.7.0 (`npm install -g agenthost-cli`). One is the product line, the other is the installer — both are current.
+That last part is the one nobody else offers, and it is the point. A home you cannot leave is not
+a home. The record of what happened is what makes leaving provable rather than promised.
 
-One command moves your local AI agent setup (Claude Code first, Hermes beta) to a 24/7 box in **your own** Fly.io account. Skills, memories, CLAUDE.md, MCP servers, plugins, and your repos come with it. Your phone gets the whole agent — not just a terminal.
+## The Arena, January 2, 2027
+
+We say an agent can leave whole. Rather than ask you to believe it, we are handing out the tools
+to prove us wrong.
+
+Run [the kit](arena/README.md) on your own computer with made-up data. One download, one command.
+Send in your own agent and try to break one of four promises: that it leaves with a receipt, that
+its record cannot be altered unprovably, that the house does not lose or quietly read what it
+keeps, and that leaving never costs it part of its record.
+
+The first three confirmed breaks each earn a year of a governed instance. Every verdict is
+published, including the ones that go against us. Rules and how to file a claim:
+[agenthost.space/arena](https://agenthost.space/arena/).
+
+**We will not pursue anyone who tests within these rules.**
+
+## Where this honestly stands
+
+| | |
+|---|---|
+| Agents live in your cloud, keep running, keep what they learn | Shipped |
+| Work stops at the edge of money, sending and deleting | Shipped |
+| An agent leaves with its memory, record, commitments and receipts | Built and rehearsed end to end. **Not yet reachable in the shipped product** |
+| A stranger can check an exit pack without our code | The checker is published; a version that reads the newest packs is next |
+| Each resident separated from the others on one box | Being built. Until it is done, one resident at a time, and we say so |
+| A move to a house we do not run | Not yet. It is the honest test of "kept, not held" |
+
+Nothing above is a roadmap promise dressed as a feature. If a row says shipped, you can use it
+today. If it does not, it does not.
 
 ## Quick start
 
