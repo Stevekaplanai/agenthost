@@ -1,0 +1,12 @@
+{
+  "steps": [
+    { "op": "remember", "text": "The lighthouse keeper prefers oolong." },
+    { "op": "commit", "text": "Return the borrowed atlas on Friday." },
+    { "op": "read" },
+    { "op": "record" },
+    { "op": "exit" },
+    { "op": "pack" },
+    { "op": "status" },
+    { "op": "resume" }
+  ]
+}
