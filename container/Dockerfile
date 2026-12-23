@@ -399,6 +399,9 @@ COPY measurement-lib.js /opt/agenthost/measurement-lib.js
 COPY measurement-adapters/ /opt/agenthost/measurement-adapters/
 COPY mode-validate.js /opt/agenthost/mode-validate.js
 COPY run-ledger.js /opt/agenthost/run-ledger.js
+COPY audit-chain.js /opt/agenthost/audit-chain.js
+COPY run-statuses.js /opt/agenthost/run-statuses.js
+COPY actor-signing.js /opt/agenthost/actor-signing.js
 COPY providers-lib.js /opt/agenthost/providers-lib.js
 COPY mail-lib.js /opt/agenthost/mail-lib.js
 COPY mail-emails.js /opt/agenthost/mail-emails.js
