@@ -1,0 +1,2 @@
+Customer builds intentionally contain no operator-specific .claude context.
+Each customer imports their own harness explicitly during setup.
